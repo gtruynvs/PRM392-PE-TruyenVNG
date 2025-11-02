@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">PE-PRM-1</string>
+    
+    <!-- Registration Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_to_get_started">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_helper">Enter your first and last name</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_helper">Example: user@example.com</string>
+    <string name="password">Password</string>
+    <string name="password_helper">At least 6 characters</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="confirm_password_helper">Re-enter your password to confirm</string>
+    <string name="register">Create Account</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="login">Login</string>
+    
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="enter_registered_email">Enter your registered email</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="remember_password">Remember Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="register_link">Register</string>
+    
+    <!-- Product Form -->
+    <string name="add_product">Add Product</string>
+    <string name="tap_to_add_image">Tap to add image</string>
+    <string name="image_url_optional">Image URL (Optional)</string>
+    <string name="image_url_helper">Enter image URL (e.g., https://example.com/image.jpg) or tap image above to select from gallery</string>
+    <string name="product_name">Product Name *</string>
+    <string name="product_name_helper">Enter the name of your product (required)</string>
+    <string name="product_description">Product Description *</string>
+    <string name="product_description_helper">Describe your product in detail (required)</string>
+    <string name="product_price">Product Price *</string>
+    <string name="product_price_helper">Enter price in dollars (e.g., 99.99)</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    
+    <!-- Product List -->
+    <string name="products">Products</string>
+    <string name="search_products">Search products…</string>
+    <string name="sort_by">Sort by:</string>
+    <string name="price_ascending">Price ↑</string>
+    <string name="price_descending">Price ↓</string>
+    <string name="reset">Reset</string>
+    <string name="no_products_found">No products found</string>
+    <string name="add_first_product">Add your first product</string>
+    <string name="cart">Cart</string>
+    
+    <!-- Cart -->
+    <string name="shopping_cart">Shopping Cart</string>
+    <string name="total_items">Total Items:</string>
+    <string name="subtotal">Subtotal:</string>
+    <string name="total">Total:</string>
+    <string name="checkout">Checkout</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="add_products_to_get_started">Add products to get started</string>
+    <string name="add_to_cart">Add to Cart</string>
+    
+    <!-- Revenue -->
+    <string name="revenue_statistics">Revenue Statistics</string>
+    <string name="filter_by">Filter by:</string>
+    <string name="day">Day</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="all">All</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="total_orders">Total Orders</string>
+    <string name="average_order_value">Average Order Value</string>
+    <string name="showing">Showing: </string>
+    <string name="all_time">All Time</string>
+    <string name="recent_orders">Recent Orders</string>
+    <string name="no_orders_yet">No orders yet</string>
+    <string name="complete_checkouts_to_see_revenue">Complete checkouts to see revenue</string>
+    
+    <!-- Accessibility -->
+    <string name="product_image">Product image</string>
+    <string name="edit_product">Edit product</string>
+    <string name="delete_product">Delete product</string>
+    <string name="remove_from_cart">Remove from cart</string>
+    <string name="product_image_preview">Product image preview</string>
+</resources>
